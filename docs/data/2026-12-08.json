@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-08",
+  "weekday": "周二",
+  "generated_at": "2026-12-08T16:12:05.886098+08:00",
+  "is_weekend_recap": false,
+  "market_data": {
+    "crypto": [
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 761.17,
+        "change_24h_pct": -6.15,
+        "volume_24h": 924685619,
+        "market_cap": 13000379194
+      },
+      {
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "price": 58.82,
+        "change_24h_pct": -5.75,
+        "volume_24h": 921897287,
+        "market_cap": 13971084560
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "price": 59.46,
+        "change_24h_pct": -4.2,
+        "volume_24h": 3598107206,
+        "market_cap": 35315054342
+      },
+      {
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "price": 3.91,
+        "change_24h_pct": -3.67,
+        "volume_24h": 316118758,
+        "market_cap": 2373634541
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "price": 1440.48,
+        "change_24h_pct": -3.64,
+        "volume_24h": 13124302419,
+        "market_cap": 176127302595
+      },
+      {
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "price": 7.41,
+        "change_24h_pct": -3.24,
+        "volume_24h": 199931767,
+        "market_cap": 5678871629
+      },
+      {
+        "symbol": "BNB",
+        "name": "BNB",
+        "price": 449.48,
+        "change_24h_pct": -3.02,
+        "volume_24h": 846530357,
+        "market_cap": 59106835105
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price": 47537,
+        "change_24h_pct": -1.09,
+        "volume_24h": 42432829193,
+        "market_cap": 956600232962
+      }
+    ],
+    "stocks": {
+      "primary": [],
+      "secondary_alerts": []
+    }
+  },
+  "news": [],
+  "analysis": {
+    "etf_summary": "ETF数据暂不可用",
+    "viewpoints": [],
+    "risk_alerts": [
+      "⚠️ AI分析引擎异常：Gemini API 请求失败 (HTTP Unknown): 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro-latest:generateContent?key=AIzaSyDZdyFVmVP-3mKH94KPhz6PT69c7z3UYPs，请手动查阅市场信息"
+    ],
+    "supplementary_news": [],
+    "translated_news": [],
+    "grounding_sources": []
+  },
+  "web_url": "https://terencey2026.github.io/Crypto-morning/"
+}
