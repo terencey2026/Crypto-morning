@@ -1,73 +1,73 @@
 {
-  "date": "2026-12-12",
-  "weekday": "周六",
-  "generated_at": "2026-12-12T20:19:10.795301+08:00",
+  "date": "2026-12-13",
+  "weekday": "周日",
+  "generated_at": "2026-12-13T17:59:39.250820+08:00",
   "is_weekend_recap": false,
   "market_data": {
     "crypto": [
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "price": 746.04,
-        "change_24h_pct": 3.22,
-        "volume_24h": 650164676,
-        "market_cap": 12750074128
-      },
-      {
-        "symbol": "LINK",
-        "name": "Chainlink",
-        "price": 7.23,
-        "change_24h_pct": 1.99,
-        "volume_24h": 176222510,
-        "market_cap": 5540754331
-      },
-      {
-        "symbol": "BNB",
-        "name": "BNB",
-        "price": 450.1,
-        "change_24h_pct": 1.71,
-        "volume_24h": 476175971,
-        "market_cap": 59188654862
-      },
-      {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "price": 47672,
-        "change_24h_pct": 1.66,
-        "volume_24h": 24326378683,
-        "market_cap": 959272514994
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "price": 60.13,
-        "change_24h_pct": 1.62,
-        "volume_24h": 572102722,
-        "market_cap": 14280119868
-      },
-      {
-        "symbol": "SOL",
-        "name": "Solana",
-        "price": 58.02,
-        "change_24h_pct": 0.88,
-        "volume_24h": 3154369956,
-        "market_cap": 34474581681
-      },
-      {
         "symbol": "UNI",
         "name": "Uniswap",
-        "price": 3.8,
-        "change_24h_pct": 0.77,
-        "volume_24h": 142642600,
-        "market_cap": 2304226945
+        "price": 4.01,
+        "change_24h_pct": 5.79,
+        "volume_24h": 211279072,
+        "market_cap": 2429514443
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 728.32,
+        "change_24h_pct": -2.23,
+        "volume_24h": 359809526,
+        "market_cap": 12448625825
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price": 1464.53,
-        "change_24h_pct": 0.53,
-        "volume_24h": 6757667059,
-        "market_cap": 179093150262
+        "price": 1486.33,
+        "change_24h_pct": 1.67,
+        "volume_24h": 5473232054,
+        "market_cap": 181780354464
+      },
+      {
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "price": 60.95,
+        "change_24h_pct": 1.4,
+        "volume_24h": 520966326,
+        "market_cap": 14478285520
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price": 48205,
+        "change_24h_pct": 1.23,
+        "volume_24h": 16637970236,
+        "market_cap": 970199762249
+      },
+      {
+        "symbol": "BNB",
+        "name": "BNB",
+        "price": 453.08,
+        "change_24h_pct": 0.84,
+        "volume_24h": 333515868,
+        "market_cap": 59586494245
+      },
+      {
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "price": 7.27,
+        "change_24h_pct": 0.66,
+        "volume_24h": 122369518,
+        "market_cap": 5575300899
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "price": 57.99,
+        "change_24h_pct": 0.39,
+        "volume_24h": 1679935216,
+        "market_cap": 34464552278
       }
     ],
     "stocks": {
